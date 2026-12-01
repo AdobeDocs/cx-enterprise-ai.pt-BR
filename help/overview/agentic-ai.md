@@ -13,10 +13,10 @@ exl-id: c1a8f9a7-4752-4040-b5f0-dc775417f536
 feature_v2:
   - id: f84b2906-3ce9-4ef0-86f6-cda249273937
     internal-label: AI Tools
-source-git-commit: 8e28bb38bd27c1e57ac7c62f74196d146d8519ca
+source-git-commit: 8ae881bacf4179951ae76afdeff1344bd51afd9b
 workflow-type: tm+mt
-source-wordcount: '1132'
-ht-degree: 9%
+source-wordcount: '1142'
+ht-degree: 8%
 ---
 # Sobre a IA do Agentic no Adobe CX Enterprise
 
@@ -53,7 +53,7 @@ A tabela a seguir lista os Experience Platform Agents disponíveis nos aplicativ
 |---|----------|----------|----------|
 | [Audience Agent](../agents/audience.md) | Capacite suas equipes para gerenciar e otimizar públicos-alvo usando solicitações de linguagem natural para obter mais facilidade, eficiência e velocidade de comercialização. | <ul><li>Real-Time CDP (edições B2B, B2C e B2P)</li><li>Adobe Journey Optimizer (edições B2B e B2C)</li></ul> | |
 | [Content Advisor Agent](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/ai-in-aem/agents/content-advisor/overview) | <ul><li>Ajuda as equipes a encontrar rapidamente o conteúdo mais relevante em toda a empresa usando linguagem natural, reduzindo o tempo gasto com pesquisas e permitindo decisões e execução mais rápidas.</li><li>Simplifique a criação de variantes de conteúdo visual a partir de ativos de origem usando prompts de linguagem natural.</li></ul> | <ul><li>Adobe Experience Manager Assets</li></ul><ul><li>Dynamic Media (Cloud Services)</li></ul> | |
-| [Data Insights Agent](https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2c-overview/data-analysis-ai) | Responde rapidamente a perguntas sobre seus dados. Ele cria visualizações relevantes no Analysis Workspace usando componentes da visualização de dados e seus dados reais. | <ul><li>Customer Journey Analytics (edições B2B e B2C)</li></ul> | Sim |
+| [Data Insights Agent](https://experienceleague.adobe.com/pt-br/docs/cx-enterprise-ai/experience-cloud-ai/agents/cja-data-insights-agent) | Responde rapidamente a perguntas sobre seus dados. Ele cria visualizações relevantes no Analysis Workspace usando componentes da visualização de dados e seus dados reais. | <ul><li>Customer Journey Analytics (edições B2B e B2C)</li></ul> | Sim |
 | [Brand Experience Agent](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/ai-in-aem/agents/brand-experience/overview) | <ul><li>Acelera a migração e a modernização de experiências digitais, reestruturando, enriquecendo e validando automaticamente os sites existentes para que as equipes possam migrar mais rápido para experiências modernas e prontas para IA, com menos risco e esforço manual.</li><li>Assume a criação e as atualizações de experiência de alto volume, reduzindo drasticamente o esforço manual e o tempo de ciclo para que as equipes possam se mover mais rapidamente sem sacrificar a qualidade ou a consistência.</li><li>Acelera a criação de formulários otimizados, na marca, gerando, estruturando e validando experiências de formulário automaticamente, permitindo que as equipes iniciem mais rápido e capturem dados de alta qualidade com o mínimo esforço manual.</li><li>Ajuda desenvolvedores e administradores técnicos do AEM CS a solucionar falhas de etapa de criação no pipeline do Cloud Manager, analisando a causa raiz e sugerindo correções.</li></ul> | <ul><li>Adobe Experience Manager Sites Cloud Services (Modernização da experiência)</li></ul><ul><li>Adobe Experience Manager Sites (Produção de experiência)</li></ul><ul><li>Adobe Experience Manager Forms (Criação de formulário)</li></ul><ul><li>Todos os aplicativos da Adobe Experience Manager baseados em nuvem (Suporte para desenvolvimento)</li></ul> | |
 | [Agente de governança de marca](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/ai-in-aem/agents/governance/overview) | Proteja a integridade e a conformidade da marca com verificações, permissões e inteligência automatizadas de políticas da marca para oferecer suporte ao DRM com governança em tempo real. | <ul><li>Adobe Experience Manager Assets</li><li>Adobe Experience Manager Sites (Política de marca)</li></ul> | |
 | [Journey Agent](../agents/ajo-agent.md) | Permita que suas equipes analisem e otimizem rapidamente as jornadas de clientes multitoque em escala. | <ul><li>Adobe Journey Optimizer (edições B2B e B2C)</li></ul> | |
@@ -70,15 +70,16 @@ A tabela a seguir lista os Agentes do Experience Platform disponíveis como apli
 |---|----------|----------|
 | [CX Enterprise Coworker](https://experienceleague.adobe.com/pt-br/docs/coworker/content/home) | Atua como um colega de equipe agente: planeja o trabalho em várias etapas de uma meta em linguagem natural, executa-o em sistemas Adobe e conectados, valida os resultados e retorna o trabalho concluído para sua aprovação — reduzindo a necessidade de coordenar as tarefas manualmente. | <ul><li>CX Enterprise Coworker (Bate-papo)</li><li>CX Enterprise Coworker (Campanhas)</li></ul> |
 | [Experimentation Agent](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer/using/content-management/content-experiment/experiment/experiment-accelerator-security) | Automatize, analise e sintetize insights para que você possa identificar rapidamente experiências de alto impacto e oportunidades de crescimento em um espaço de trabalho centralizado — tudo isso enquanto reduz os processos manuais. | <ul><li>AJO Experimentation Accelerator</li></ul> |
-| [Agente de Otimização LLM](https://experienceleague.adobe.com/pt-br/docs/llm-optimizer/using/home) | Melhore a visibilidade, a precisão e a influência em ambientes de pesquisa orientados por IA, forneça insights sobre a presença da marca em respostas geradas por IA, ofereça recomendações de conteúdo prescritivas e automatize correções de otimização. | <ul><li>Adobe LLM Optimizer</li></ul> |
+| [Visibilidade da marca](https://experienceleague.adobe.com/pt-br/docs/brand-visibility/using/home) | Aumente sua marca com o Adobe Brand Visibility (antigo LLM Optimizer). Rastreie menções, descubra insights e ganhe a pesquisa orientada por IA. Comece a otimizar hoje mesmo. | <ul><li>Adobe Brand Visibility</li></ul> |
 | [Site Optimization Agent](https://experienceleague.adobe.com/pt-br/docs/experience-manager-sites-optimizer/content/home) | Maximize o impacto nos negócios, detectando e implantando automaticamente as melhorias no site. Com o uso de IA gerativa e várias tecnologias de monitoramento, você pode aumentar a aquisição de tráfego do site, o engajamento e muito mais | <ul><li>AEM Sites Optimizer</li></ul> |
 | [Product Advisor Agent](https://experienceleague.adobe.com/pt-br/docs/brand-concierge/content/documentation/overview) | Impulsione a conversão e o engajamento por meio da descoberta inteligente de produtos com reconhecimento de contexto e adaptada às preferências e comportamentos individuais. | <ul><li>Adobe Brand Concierge</li></ul> |
 
 ## Mais ajuda sobre este tópico
 
+* [Adobe CX Enterprise Coworker para plataformas de IA](https://experienceleague.adobe.com/pt-br/docs/coworker/content/ai-platforms)
 * [Ferramentas do CX Enterprise Agent](https://experienceleague.adobe.com/pt-br/docs/cx-enterprise-agentic-tools/using/overview#adobe-cx-enterprise-agentic-tools)
 * [Trabalhos de agentes e consumo de crédito de IA](ai-credit-consumption.md)
 * [Página inicial da documentação de IA](https://experienceleague.adobe.com/pt-br/docs/ai) página inicial da documentação
 * [Visão geral dos agentes no Experience Manager as a Cloud Service](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/ai-in-aem/agents/overview)
 
-[!BADGE Saiba mais sobre o Adobe for Business]{type=Informative url="https://business.adobe.com/br/products/experience-platform/agent-orchestrator.html" tooltip="Acesse Business.adobe.com"}
+[!BADGE Obter ajuda sobre o CX Enterprise Coworker]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/coworker/content/home" tooltip="Ir para a ajuda do Colaborador"}
