@@ -16,14 +16,14 @@ role_v2:
     internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 3ec1855f07f9e291fc7925059dec0d4a8ba5f3b0
+source-git-commit: 3d7d953c7a214bdfcf8fab3f81bf9fa2502dae55
 workflow-type: tm+mt
-source-wordcount: '561'
+source-wordcount: '576'
 ht-degree: 6%
 ---
 # Sobre a IA no CX Enterprise
 
-[!DNL CX Enterprise Coworker] é o companheiro de equipe da Adobe para experiência do cliente e trabalho de marketing: você descreve uma meta e o Colaborador planeja, executa e valida o trabalho nos aplicativos da Adobe, com a sua supervisão. O Co-worker foi criado com base nas mesmas duas formas de IA disponíveis no CX Enterprise — **IA gerativa**, que você solicita diretamente para criar conteúdo ou obter uma resposta, e **IA agêntica**, que planeja e executa o trabalho de várias etapas — e orquestra os Agentes Experience Platform especializados disponíveis nos seus aplicativos licenciados, em vez de substituí-los.
+[!DNL CX Enterprise Coworker] é o companheiro de equipe da Adobe para experiência do cliente e trabalho de marketing: você descreve uma meta e o Colaborador planeja, executa e valida o trabalho nos aplicativos da Adobe, com a sua supervisão. O mecanismo de orquestração do Colaborador é uma evolução do Adobe Experience Platform Agent Orchestrator e funciona junto com, em vez de substituir, os agentes Experience Platform especializados já disponíveis em seus aplicativos licenciados. Os aplicativos do Adobe CX Enterprise usam a IA de duas maneiras complementares: a **IA gerativa**, que você solicita diretamente para criar conteúdo ou obter uma resposta, e a **IA agêntica**, que planeja e executa o trabalho em várias etapas em seu nome, com a sua supervisão.
 
 Os tópicos a seguir descrevem onde a IA gerativa e de agente está disponível no CX Enterprise hoje e como o colega de trabalho, o assistente de IA e os agentes da Experience Platform estão relacionados.
 
