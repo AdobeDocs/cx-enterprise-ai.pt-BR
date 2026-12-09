@@ -23,7 +23,7 @@ Você pode usar a integração do Adobe Real-Time CDP MCP para consultar públic
 >
 >O Beta do MCP [!DNL Real-Time CDP] termina em 31 de janeiro de 2027. Após essa data, não será mais possível conectar clientes MCP ao servidor do Beta.
 >
->Para continuar o trabalho com [!DNL Real-Time CDP], use o [Adobe CX Enterprise Coworker para Plataformas de IA](https://experienceleague.adobe.com/en/docs/coworker/content/ai-platforms){target="_blank"}.
+>Para continuar o trabalho com [!DNL Real-Time CDP], use o [Adobe CX Enterprise Coworker para Plataformas de IA](https://experienceleague.adobe.com/pt-br/docs/coworker/content/ai-platforms){target="_blank"}.
 >Revise os pré-requisitos e as instruções de configuração para [!DNL Claude], [!DNL ChatGPT] ou [!DNL Microsoft Copilot].
 
 >[!AVAILABILITY]
@@ -87,7 +87,7 @@ O servidor MCP do Real-Time CDP foi criado para **monitoramento e triagem**. Com
 
 O Beta do MCP [!DNL Real-Time CDP] termina em 31 de janeiro de 2027. Essas instruções de conexão se aplicam a organizações que já têm acesso ao Beta.
 
-Para continuar trabalhando com [!DNL Real-Time CDP], verifique os [pré-requisitos e instruções de instalação do Co-worker](https://experienceleague.adobe.com/en/docs/coworker/content/ai-platforms){target="_blank"}.
+Para continuar trabalhando com [!DNL Real-Time CDP], verifique os [pré-requisitos e instruções de instalação do Co-worker](https://experienceleague.adobe.com/pt-br/docs/coworker/content/ai-platforms){target="_blank"}.
 
 ## Pré-requisitos {#mcp-prerequisites}
 
@@ -265,7 +265,7 @@ O servidor MCP do Real-Time CDP funciona com qualquer cliente que suporte servid
 
 +++Como faço para obter acesso?
 
-Para continuar o trabalho com [!DNL Real-Time CDP], use o [Adobe CX Enterprise Coworker para Plataformas de IA](https://experienceleague.adobe.com/en/docs/coworker/content/ai-platforms){target="_blank"}. Revise os pré-requisitos e as instruções de configuração. O Beta do MCP termina em 31 de janeiro de 2027.
+Para continuar o trabalho com [!DNL Real-Time CDP], use o [Adobe CX Enterprise Coworker para Plataformas de IA](https://experienceleague.adobe.com/pt-br/docs/coworker/content/ai-platforms){target="_blank"}. Revise os pré-requisitos e as instruções de configuração. O Beta do MCP termina em 31 de janeiro de 2027.
 +++
 
 +++Como funciona a autenticação?
