@@ -2,10 +2,10 @@
 title: Ferramentas do Customer Journey Analytics no CX Coworker Gateway
 description: Saiba quais ferramentas do Adobe Customer Journey Analytics estão disponíveis por meio do Adobe CX Coworker Gateway.
 hide: true
-source-git-commit: 1f9534bea8653a8dcf4dc89f5f7f2702477b6c97
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '673'
-ht-degree: 3%
+source-wordcount: '670'
+ht-degree: 4%
 ---
 
 # Ferramentas do Customer Journey Analytics no Adobe CX Coworker Gateway {#cja-mcp}
@@ -14,7 +14,7 @@ Use as ferramentas de produto do Customer Journey Analytics para explorar visual
 
 >[!AVAILABILITY]
 >
->As ferramentas do Customer Journey Analytics estão disponíveis para clientes com uma licença da Customer Journey Analytics. O acesso é controlado pela permissão **Acesso ao MCP** no Adobe Admin Console. Consulte [Acessar as ferramentas do CX Co-worker Gateway](access.md).
+>As ferramentas do Customer Journey Analytics estão disponíveis para clientes com uma licença da Customer Journey Analytics. O acesso é controlado pela permissão **Acesso ao MCP** no Adobe Admin Console. Consulte [Acessar ferramentas do CX Coworker Gateway](access.md).
 
 ## Principais recursos {#mcp-capabilities}
 
@@ -28,7 +28,7 @@ As ferramentas do Customer Journey Analytics oferecem suporte a workflows de an�
 
 >[!IMPORTANT]
 >
->Ao contrário das ferramentas de produto do [Real-Time CDP](rtcdp-mcp.md), [Experience Platform](aep-mcp.md) e [Journey Optimizer](ajo-mcp.md) somente leitura, as ferramentas do Customer Journey Analytics incluem operações de gravação. Eles podem criar e atualizar segmentos, métricas calculadas, intervalos de datas, projetos e públicos-alvo. Revise e valide todas as alterações iniciadas pelo MCP antes de confiar nelas.
+>Diferentemente das ferramentas de produto do [!DNL Real-Time CDP], [Experience Platform](aep-mcp.md) e [Journey Optimizer](ajo-mcp.md) somente leitura, as ferramentas do Customer Journey Analytics incluem operações de gravação. Eles podem criar e atualizar segmentos, métricas calculadas, intervalos de datas, projetos e públicos-alvo. Revise e valide todas as alterações iniciadas pelo MCP antes de confiar nelas.
 
 ## Ferramentas disponíveis {#mcp-tools}
 
@@ -83,11 +83,11 @@ As permissões do produto ainda se aplicam. Sua conta deve ser capaz de visualiz
 
 **Visão geral**
 
->[!VIDEO](https://video.tv.adobe.com/v/3486319/?captions=por_br&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3486313/?learn=on&enablevpops)
 
 **Em ação**
 
->[!VIDEO](https://video.tv.adobe.com/v/3486330/?captions=por_br&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3486314/?learn=on&enablevpops)
 
 ## Mais informações {#mcp-more}
 
