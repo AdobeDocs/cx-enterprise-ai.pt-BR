@@ -8,22 +8,27 @@ badge: label="Beta" type="Informative"
 role: User, Developer
 level: Beginner, Intermediate
 hide: true
-hidefromtoc: true
+hidefromtoc: yes
 index: false
-source-git-commit: 30f4d593bdec8cb45d10c4c49fac3dce16e8ca03
+source-git-commit: 34af113a5405888db1aa17642cc3771dc3faed90
 workflow-type: tm+mt
-source-wordcount: '2634'
+source-wordcount: '2288'
 ht-degree: 0%
-
 ---
-
 # Real-Time CDP MCP (Beta) {#rtcdp-mcp}
 
 Você pode usar a integração do Adobe Real-Time CDP MCP para consultar públicos, destinos e integridade da ativação usando prompts em linguagem simples, sem gravar chamadas de API ou navegar nas telas dos produtos. Essa integração atende clientes do Adobe Real-Time CDP e do Adobe Real-Time CDP B2B edition, fornecendo uma maneira conversacional de inspecionar dados e workflows compatíveis do Real-Time CDP de clientes compatíveis com MCP. Leia este guia para saber como a integração funciona, o que você pode fazer com ela e como começar.
 
+>[!IMPORTANT]
+>
+>O Beta do MCP [!DNL Real-Time CDP] termina em 31 de janeiro de 2027. Após essa data, não será mais possível conectar clientes MCP ao servidor do Beta.
+>
+>Para continuar o trabalho com [!DNL Real-Time CDP], use o [Adobe CX Enterprise Coworker para Plataformas de IA](https://experienceleague.adobe.com/pt-br/docs/coworker/content/ai-platforms){target="_blank"}.
+>Revise os pré-requisitos e as instruções de configuração para [!DNL Claude], [!DNL ChatGPT] ou [!DNL Microsoft Copilot].
+
 >[!AVAILABILITY]
 >
->O Real-Time CDP MCP está no Beta. O recurso e a documentação estão sujeitos a alterações. O servidor MCP do Real-Time CDP é distribuído como um **servidor de transporte HTTP remoto** que os usuários instalam e configuram em clientes MCP e plataformas de aplicativos com suporte (por exemplo, [!DNL Claude], [!DNL ChatGPT], [!DNL Claude Code], [!DNL Codex], [!DNL Cursor] ou [!DNL VS Code]). A autenticação é tratada por meio de um **fluxo de logon baseado em navegador** — quando o cliente se conecta ao servidor pela primeira vez, ele abre o navegador padrão para que você possa entrar com as credenciais da Adobe e autorizar o acesso. Entre em contato com o representante da Adobe para acessar este programa da Beta.
+>O MCP [!DNL Real-Time CDP] estará no Beta até 31 de janeiro de 2027. O recurso e a documentação estão sujeitos a alterações. Use essas instruções somente se você já tiver acesso ao servidor do Beta. Você se conecta por meio de transporte HTTP remoto e faz logon com suas credenciais do Adobe em seu navegador.
 
 ## Beta, segurança e avisos legais {#mcp-notices}
 
@@ -53,29 +58,6 @@ O servidor MCP do Real-Time CDP é uma superfície de monitoramento e triagem **
 >
 >Todas as ferramentas no Beta atual são **somente leitura**. Operações de gravação — incluindo criação, ativação, atualização ou exclusão de públicos, destinos ou fluxos de dados — não são compatíveis.
 
-A versão do Beta inclui as 18 ferramentas a seguir:
-
-| Ferramenta | Descrição |
-| --- | --- |
-| `search_audiences` | Liste e pesquise públicos-alvo por nome, tipo de entidade, estado do ciclo de vida, namespace de identidade ou origem. |
-| `preview_audience_membership` | Estime o tamanho de uma expressão de segmento do PQL ou SDD antes de salvá-la como um público. |
-| `inspect_audience_evaluation_jobs` | Recupere registros de trabalho de avaliação do segmento para diagnosticar por que um público-alvo em lote não está sendo atualizado ou para confirmar o histórico de avaliação recente. |
-| `inspect_audience_export_jobs` | Recupere registros de trabalho de exportação de público-alvo para confirmar as exportações concluídas ou exibir detalhes de falha. |
-| `search_destination_connectors` | Liste os tipos de conectores de destino disponíveis na plataforma (por exemplo, [!DNL Amazon S3], [!DNL Google Ads], [!DNL Salesforce] CRM). |
-| `search_destination_accounts` | Listar contas de destino autenticadas — instâncias configuradas de um tipo de conector de destino. |
-| `search_destination_input_connections` | Recupere a entrada do lado do Experience Platform de um fluxo de destino — o público-alvo ou conjunto de dados que está sendo exportado. |
-| `search_destination_output_connections` | Recuperar o endpoint externo de um fluxo de destino — caminho de destino, formato de arquivo e configuração de entrega. |
-| `search_destination_flows` | Liste e inspecione os fluxos de ativação de destino configurados, incluindo seu estado, mapeamentos e agendamento. |
-| `inspect_flow_runs` | Recuperar histórico de execução para fluxos de origem e destino — status, tempo, contagens de registros e detalhes de falhas por execução. |
-| `search_source_connectors` | Liste os tipos de conector de origem disponíveis na plataforma. |
-| `search_source_accounts` | Listar contas de origem autenticadas — instâncias configuradas de um tipo de conector de origem. |
-| `search_source_input_connections` | Recupere a camada de seleção de dados de um fluxo de origem — o que está sendo extraído de uma conta. |
-| `search_source_output_connections` | Recupere o destino do conjunto de dados do Experience Platform de um fluxo de origem — onde os dados assimilados chegam. |
-| `search_source_flows` | Liste e inspecione os pipelines configurados de assimilação de origem, incluindo estado, mapeamentos e agendamento. |
-| `search_identity_namespaces` | Listar definições de namespace de identidade em sua sandbox — tanto namespaces padrão quanto personalizados da Adobe. |
-| `search_merge_policies` | Registros da política de mesclagem de listas que controlam como os Perfis de clientes em tempo real são montados a partir de fragmentos de perfil. |
-| `search_organizations` | Listar as organizações da Adobe acessíveis ao usuário autenticado. |
-
 ## Casos de uso {#mcp-use-cases}
 
 O servidor MCP do Real-Time CDP foi criado para **monitoramento e triagem**. Como o servidor funciona com IDs em vez de nomes, um fluxo de trabalho típico começa com uma lista — peça a Claude para mostrar o que está disponível, escolha o item desejado e faça perguntas de acompanhamento usando a ID retornada.
@@ -101,28 +83,18 @@ O servidor MCP do Real-Time CDP foi criado para **monitoramento e triagem**. Com
 | **Listar políticas de mesclagem** | &quot;Listar minhas políticas de mesclagem e mostrar qual é o padrão.&quot; |
 | **Encontrar a ID da organização** | &quot;Listar as organizações da Adobe às quais tenho acesso.&quot; |
 
-## Acesso e habilitação {#mcp-access}
+## Disponibilidade do Beta {#mcp-access}
 
->[!AVAILABILITY]
->
->O servidor MCP do Real-Time CDP está no Beta e não está aberto para inscrição de autoatendimento. O acesso é feito apenas por convite e exige que sua organização da Adobe seja explicitamente solicitada antes que você possa se conectar.
+O Beta do MCP [!DNL Real-Time CDP] termina em 31 de janeiro de 2027. Essas instruções de conexão se aplicam a organizações que já têm acesso ao Beta.
 
-Para solicitar acesso:
-
-1. Entre em contato com seu representante de conta da Adobe (Gerente de sucesso do cliente, Gerente técnico de conta ou Executivo de conta) e expresse seu interesse no programa Real-Time CDP MCP Beta.
-2. O representante da Adobe entrará em contato com a equipe de produtos para avaliar a qualificação e habilitar a ID da organização.
-3. Depois de ativado, o representante da Adobe confirmará o acesso e fornecerá material de integração adicional.
-
->[!NOTE]
->
->Somente as organizações que foram explicitamente ativadas podem se conectar ao servidor MCP do Real-Time CDP. Tentar conectar-se antes da ativação resultará em um erro de autenticação.
+Para continuar trabalhando com [!DNL Real-Time CDP], verifique os [pré-requisitos e instruções de instalação do Co-worker](https://experienceleague.adobe.com/pt-br/docs/coworker/content/ai-platforms){target="_blank"}.
 
 ## Pré-requisitos {#mcp-prerequisites}
 
 Antes de conectar o servidor MCP do Real-Time CDP ao seu cliente MCP, verifique o seguinte:
 
 * Você tem uma licença ativa do Real-Time CDP.
-* Sua organização da Adobe foi habilitada para o programa Beta pelo representante da Adobe (consulte [Acesso e habilitação](#mcp-access)).
+* Você já tem acesso ao Beta MCP [!DNL Real-Time CDP] (consulte [Disponibilidade do Beta](#mcp-access)).
 * Você tem acesso a um cliente MCP com suporte, como [!DNL Claude], [!DNL ChatGPT], [!DNL Claude Code], [!DNL Codex], [!DNL Cursor] ou [!DNL VS Code].
 * Você tem a ID da organização e o nome da sandbox que deseja consultar.
 * Você tem as permissões necessárias no Adobe Experience Platform para exibir públicos, destinos e entidades de serviço de fluxo.
@@ -195,7 +167,7 @@ Depois que o conector for adicionado, ative-o em uma conversa e conclua o logon 
 Em [!DNL ChatGPT], adicione o servidor MCP do Real-Time CDP como um **conector personalizado**:
 
 1. Navegue até **Configurações → Conectores** (ou **Configurações → Aplicativos e conectores**, dependendo do seu plano).
-2. Selecione **Adicionar conector** e insira `https://rtcdp-mcp.adobe.io/mcp` como a URL do servidor.
+2. Select **Adicionar conector** e inserir `https://rtcdp-mcp.adobe.io/mcp` como a URL do servidor.
 3. Salve o conector. Dependendo do seu plano do [!DNL ChatGPT], esta etapa pode exigir **Modo de desenvolvedor** ou aprovação do administrador do espaço de trabalho.
 4. Quando o conector estiver ativado, autentique por meio do logon no navegador da Adobe quando solicitado na primeira vez que usar o.
 
@@ -204,8 +176,8 @@ Em [!DNL ChatGPT], adicione o servidor MCP do Real-Time CDP como um **conector p
 No Cursor, adicione o servidor MCP do Real-Time CDP como um servidor MCP remoto:
 
 1. Abra **Configurações → MCP**.
-2. Selecione **Adicionar novo servidor** e insira `https://rtcdp-mcp.adobe.io/mcp` como a URL do servidor.
-3. Selecione **conectar** para acionar a entrada da Adobe baseada em navegador e autenticar.
+2. Select **Adicionar novo servidor** e inserir `https://rtcdp-mcp.adobe.io/mcp` como a URL do servidor.
+3. Select **conecte** para acionar a entrada da Adobe baseada em navegador e autenticar.
 
 Depois de conectadas, as ferramentas do Real-Time CDP ficam disponíveis nos modos Compositor e Agente do cursor.
 
@@ -229,7 +201,7 @@ Em seguida, inicie o Claude Code e execute:
 /mcp
 ```
 
-Selecione o servidor `rtcdp` e conclua o fluxo de logon do Adobe em seu navegador. Se você já tiver adicionado o servidor no `claude.ai`, ele poderá aparecer automaticamente no Código Claude quando ambos estiverem conectados à mesma conta.
+Select o servidor `rtcdp` e conclua o fluxo de logon do Adobe em seu navegador. Se você já tiver adicionado o servidor no `claude.ai`, ele poderá aparecer automaticamente no Código Claude quando ambos estiverem conectados à mesma conta.
 
 #### Codex
 
@@ -293,7 +265,7 @@ O servidor MCP do Real-Time CDP funciona com qualquer cliente que suporte servid
 
 +++Como faço para obter acesso?
 
-O acesso é por convite somente durante a Beta. Entre em contato com o representante de conta da Adobe (Gerente de sucesso do cliente, Gerente técnico de conta ou Executivo de conta) para solicitar a inscrição. Seu representante da Adobe entrará em contato com a equipe de produtos para habilitar sua organização. Consulte [Acesso e habilitação](#mcp-access) para obter detalhes.
+Para continuar o trabalho com [!DNL Real-Time CDP], use o [Adobe CX Enterprise Coworker para Plataformas de IA](https://experienceleague.adobe.com/pt-br/docs/coworker/content/ai-platforms){target="_blank"}. Revise os pré-requisitos e as instruções de configuração. O Beta do MCP termina em 31 de janeiro de 2027.
 +++
 
 +++Como funciona a autenticação?
