@@ -5,9 +5,9 @@ user-guide-description: Saiba como criar, configurar, integrar e estender o Assi
 description: Saiba mais sobre as ferramentas de IA no CX Enterprise. Melhore o conhecimento do seu produto e obtenha insights operacionais usando IA no CX Enterprise.
 role: Admin,User,Developer,Leader
 dummy: true
-source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
+source-git-commit: 42ebec1030b1b39bee8c9034ef3aae00c6ddf69b
 workflow-type: tm+mt
-source-wordcount: '215'
+source-wordcount: '218'
 ht-degree: 19%
 ---
 
@@ -30,6 +30,7 @@ ht-degree: 19%
 - Agent AI {#agents}
   - [Agent Orchestrator](./agents/agent-orchestrator.md)
   - [Audience Agent](./agents/audience.md)
+  - [Data Insights Agent](./agents/cja-data-insights-agent.md)
   - [Agente de gerenciamento de dados](./agents/data-management.md)
   - [Agente de experimento](./agents/agent-experiment.md)
   - [Agente de descoberta de campo](./agents/field-discovery-agent.md)
