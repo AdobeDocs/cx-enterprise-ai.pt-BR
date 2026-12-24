@@ -33,14 +33,14 @@ As quatro habilidades de agente de gerenciamento de dados a seguir estão dispon
 
 Use habilidades de agente de gerenciamento de dados quando precisar encontrar e analisar conjuntos de dados do Evento de experiência e definir, alterar ou remover uma política de retenção de data lake.
 
-Se você não tem certeza se uma política de retenção de data lake é a opção certa para sua meta, consulte [Escolher o recurso de gerenciamento do ciclo de vida dos dados](https://experienceleague.adobe.com/en/docs/experience-platform/data-lifecycle/choose-a-capability) correto para comparar as opções de retenção e exclusão disponíveis.
+Se você não tem certeza se uma política de retenção de data lake é a opção certa para sua meta, consulte [Escolher o recurso de gerenciamento do ciclo de vida dos dados](https://experienceleague.adobe.com/pt-br/docs/experience-platform/data-lifecycle/choose-a-capability) correto para comparar as opções de retenção e exclusão disponíveis.
 
 Essas habilidades não gerenciam os seguintes recursos relacionados:
 
 - **Política de retenção de repositório de perfil.** Para gerenciar por quanto tempo os Eventos de experiência permanecem no armazenamento de Perfis, configure uma política de expiração de Evento de experiência em conjuntos de dados de Evento de experiência habilitados para perfil. Consulte [Expiração do evento de experiência](https://experienceleague.adobe.com/pt-br/docs/experience-platform/profile/event-expirations).
 - **Expiração de dados de perfil pseudônimo em toda a sandbox.** Para excluir automaticamente dados de perfil pseudônimo em uma sandbox depois que ela atender às condições configuradas, consulte [Perfis pseudônimos](https://experienceleague.adobe.com/pt-br/docs/experience-platform/profile/pseudonymous-profiles).
-- **Expiração do conjunto de dados.** Para agendar um conjunto de dados inteiro para exclusão em uma data futura, consulte [Expiração do conjunto de dados](https://experienceleague.adobe.com/en/docs/experience-platform/data-lifecycle/ui/dataset-expiration).
-- **Exclusão de Registro.** Para remover registros de perfis individuais por motivos de privacidade ou higiene, consulte [Exclusão de registro](https://experienceleague.adobe.com/en/docs/experience-platform/data-lifecycle/ui/record-delete).
+- **Expiração do conjunto de dados.** Para agendar um conjunto de dados inteiro para exclusão em uma data futura, consulte [Expiração do conjunto de dados](https://experienceleague.adobe.com/pt-br/docs/experience-platform/data-lifecycle/ui/dataset-expiration).
+- **Exclusão de Registro.** Para remover registros de perfis individuais por motivos de privacidade ou higiene, consulte [Exclusão de registro](https://experienceleague.adobe.com/pt-br/docs/experience-platform/data-lifecycle/ui/record-delete).
 
 ## Pré-requisitos {#prerequisites}
 
@@ -50,7 +50,7 @@ Antes de começar, verifique se você tem:
 - As permissões do Adobe Experience Platform necessárias para os conjuntos de dados e ações de retenção que você deseja usar. As habilidades do agente de gerenciamento de dados usam suas permissões existentes do Experience Platform e não concedem acesso adicional. Consulte a [Visão geral do controle de acesso](https://experienceleague.adobe.com/pt-br/docs/experience-platform/access-control/home) para saber como as permissões e funções do Adobe Experience Platform funcionam.
 - O plug-in CXO do Adobe instalado no CX Coworker.
 
-Para obter instruções sobre como instalar plug-ins, consulte o [Guia da Interface do Usuário do Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide).
+Para obter instruções sobre como instalar plug-ins, consulte o [Guia da Interface do Usuário do Coworker](https://experienceleague.adobe.com/pt-br/docs/coworker/content/chat/ui-guide).
 
 ## Usar habilidades de agilidade no gerenciamento de dados {#use-the-data-management-agent}
 
@@ -62,13 +62,13 @@ Interaja com habilidades de agente de gerenciamento de dados por meio do CX Cowo
 
 Para usar habilidades de agente de gerenciamento de dados:
 
-1. Navegue até **[!UICONTROL CX Coworker]**. Para obter detalhes de acesso, consulte o [Guia da Interface do Usuário do Colaborador](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide).
+1. Navegue até **[!UICONTROL CX Coworker]**. Para obter detalhes de acesso, consulte o [Guia da Interface do Usuário do Colaborador](https://experienceleague.adobe.com/pt-br/docs/coworker/content/chat/ui-guide).
 1. Insira uma solicitação que descreva o que você deseja realizar.
 1. Revise os resultados e use perguntas de acompanhamento para continuar sua investigação.
 
 Se uma solicitação alterar uma política de retenção de data lake, as habilidades mostrarão o impacto proposto e exigirão sua confirmação antes de aplicar a alteração.
 
-Para um fluxo de trabalho completo para identificação de conjuntos de dados, análise do impacto de uso e retenção e gerenciamento de políticas de retenção de data lake, consulte [Gerenciar retenção de data lake](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-management/manage-data-lake-retention).
+Para um fluxo de trabalho completo para identificação de conjuntos de dados, análise do impacto de uso e retenção e gerenciamento de políticas de retenção de data lake, consulte [Gerenciar retenção de data lake](https://experienceleague.adobe.com/pt-br/docs/coworker/content/chat/use-cases/data-management/manage-data-lake-retention).
 
 ## Como as habilidades agênticas de gerenciamento de dados funcionam {#how-the-data-management-agent-works}
 
@@ -80,6 +80,6 @@ As habilidades dos agentes de gerenciamento de dados podem identificar conjuntos
 
 ## Próximas etapas {#next-steps}
 
-Para obter orientação sobre como usar cada habilidade para localizar, analisar e gerenciar a retenção de data lake em seus conjuntos de dados de Evento de experiência, consulte [Gerenciar a retenção de data lake](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-management/manage-data-lake-retention).
+Para obter orientação sobre como usar cada habilidade para localizar, analisar e gerenciar a retenção de data lake em seus conjuntos de dados de Evento de experiência, consulte [Gerenciar a retenção de data lake](https://experienceleague.adobe.com/pt-br/docs/coworker/content/chat/use-cases/data-management/manage-data-lake-retention).
 
-Para obter mais informações sobre como as políticas de retenção de data lake funcionam no Adobe Experience Platform, incluindo comportamento e configuração de retenção, consulte [Guia de retenção do conjunto de dados (TTL) de evento de experiência](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/experience-event-dataset-retention-ttl-guide).
+Para obter mais informações sobre como as políticas de retenção de data lake funcionam no Adobe Experience Platform, incluindo comportamento e configuração de retenção, consulte [Guia de retenção do conjunto de dados (TTL) de evento de experiência](https://experienceleague.adobe.com/pt-br/docs/experience-platform/catalog/datasets/experience-event-dataset-retention-ttl-guide).
